@@ -1,7 +1,7 @@
 "use client";
 import Image from "next/image";
 import { useRouter } from "next/navigation";
-import { memo, MouseEvent, useEffect, useState } from "react";
+import { memo, useEffect, useState } from "react";
 
 export interface Product {
   id: number;
@@ -29,10 +29,6 @@ const Csr = () => {
     router.push(`/csr/${id}`);
   };
 
-  const handleAddCart = (e: MouseEvent<HTMLButtonElement>) => {
-    e.stopPropagation();
-  };
-
   return (
     <div className="container mx-auto px-4 py-8 grid grid-cols-4 gap-6 max-md:grid-cols-3 max-sm:grid-cols-2">
       {data.map((product) => (
@@ -55,25 +51,6 @@ const Csr = () => {
             <h1 className="text-lg font-semibold text-gray-800 line-clamp-1">
               {product.title}
             </h1>
-            <p className="text-sm text-gray-500 capitalize">
-              {product.category}
-            </p>
-
-            <div className="flex justify-between items-center mt-2">
-              <span className="text-green-600 font-bold text-lg">
-                ${product.price}
-              </span>
-              <span className="text-yellow-500 font-medium">
-                ⭐ {product.rating}
-              </span>
-            </div>
-
-            <button
-              onClick={handleAddCart}
-              className="mt-3 w-full bg-blue-600 text-white py-2 px-4 rounded-lg hover:bg-blue-700 transition cursor-pointer"
-            >
-              Add to Cart
-            </button>
           </div>
         </div>
       ))}

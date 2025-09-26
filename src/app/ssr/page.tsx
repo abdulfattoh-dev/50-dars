@@ -39,16 +39,6 @@ const Ssr = async () => {
             <h1 className="text-lg font-semibold text-gray-800 line-clamp-1">
               {recipe.name}
             </h1>
-            <p className="text-sm text-gray-500 capitalize">{recipe.cuisine}</p>
-
-            <div className="flex justify-between items-center mt-2">
-              <span className="text-green-600 font-bold text-lg">
-                {recipe.difficulty}
-              </span>
-              <span className="text-yellow-500 font-medium">
-                ⭐ {recipe.rating}
-              </span>
-            </div>
           </div>
         </Link>
       ))}

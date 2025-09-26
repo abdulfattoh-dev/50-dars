@@ -37,9 +37,6 @@ const Isr = async () => {
             <h1 className="text-lg font-semibold text-gray-800 line-clamp-1">
               {user.title}
             </h1>
-            <p className="text-sm text-gray-500 capitalize line-clamp-4">
-              {user.body}
-            </p>
           </div>
         </Link>
       ))}

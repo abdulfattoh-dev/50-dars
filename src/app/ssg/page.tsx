@@ -40,13 +40,6 @@ const Ssg = async () => {
             <h1 className="text-lg font-semibold text-gray-800 line-clamp-1">
               {user.firstName} {user.lastName}
             </h1>
-            <p className="text-sm text-gray-500">{user.email}</p>
-
-            <div className="flex justify-between items-center mt-2">
-              <span className="text-green-600 font-bold text-lg">
-                {user.gender}
-              </span>
-            </div>
           </div>
         </Link>
       ))}
